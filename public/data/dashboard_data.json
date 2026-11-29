@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T03:26:41.072693Z",
+  "generated_at": "2026-11-29T02:14:27.838661Z",
   "summary": {
     "past_30_day": {
       "current_total": 228416,
@@ -15,22 +15,22 @@
   },
   "weather_strip": [
     {
-      "date": "2026-11-28",
-      "weather": "雨　時々　くもり　所により　雷　を伴う",
-      "wind": "南の風　後　西の風　やや強く　海上　では　西の風　強く",
-      "precipitation_pct": 90,
-      "rain_risk": true
-    },
-    {
       "date": "2026-11-29",
-      "weather": "くもり　昼過ぎ　まで　時々　雨か雪　所により　昼前　まで　雷　を伴う",
-      "wind": "西の風　やや強く　後　南の風　海上　では　西の風　強く",
-      "precipitation_pct": 90,
+      "weather": "雨か雪　夜　くもり　所により　夕方　まで　雷　を伴う",
+      "wind": "北の風　やや強く　後　南の風",
+      "precipitation_pct": 60,
       "rain_risk": true
     },
     {
       "date": "2026-11-30",
-      "weather": "晴れ　時々　くもり",
+      "weather": "晴れ　明け方　まで　くもり",
+      "wind": "南の風　海上　では　南の風　やや強く",
+      "precipitation_pct": 10,
+      "rain_risk": false
+    },
+    {
+      "date": "2026-12-01",
+      "weather": "くもり",
       "wind": "南の風",
       "precipitation_pct": null,
       "rain_risk": false
@@ -455,11 +455,6 @@
   "nudges": [
     {
       "type": "weather",
-      "date": "2026-11-28",
-      "message": "High rain probability — activate the indoor-activity plan and notify guests in advance."
-    },
-    {
-      "type": "weather",
       "date": "2026-11-29",
       "message": "High rain probability — activate the indoor-activity plan and notify guests in advance."
     },
@@ -472,25 +467,25 @@
   "weather_data_is_stale": true,
   "estimated_outlook": [
     {
-      "date": "2026-11-28",
-      "estimated_demand": 13473.5,
-      "weather": "雨　時々　くもり　所により　雷　を伴う",
-      "precipitation_pct": 90,
-      "rain_risk": true,
-      "is_estimated": true
-    },
-    {
       "date": "2026-11-29",
-      "estimated_demand": 13473.5,
-      "weather": "くもり　昼過ぎ　まで　時々　雨か雪　所により　昼前　まで　雷　を伴う",
-      "precipitation_pct": 90,
+      "estimated_demand": 13335.3,
+      "weather": "雨か雪　夜　くもり　所により　夕方　まで　雷　を伴う",
+      "precipitation_pct": 60,
       "rain_risk": true,
       "is_estimated": true
     },
     {
       "date": "2026-11-30",
-      "estimated_demand": 13412.7,
-      "weather": "晴れ　時々　くもり",
+      "estimated_demand": 13363.4,
+      "weather": "晴れ　明け方　まで　くもり",
+      "precipitation_pct": 10,
+      "rain_risk": false,
+      "is_estimated": true
+    },
+    {
+      "date": "2026-12-01",
+      "estimated_demand": 13363.4,
+      "weather": "くもり",
       "precipitation_pct": null,
       "rain_risk": false,
       "is_estimated": true
