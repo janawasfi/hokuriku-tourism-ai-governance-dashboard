@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T02:48:54.925753Z",
+  "generated_at": "2026-12-01T10:05:49.320575Z",
   "summary": {
     "past_30_day": {
       "current_total": 228416,
@@ -15,23 +15,23 @@
   },
   "weather_strip": [
     {
-      "date": "2026-11-30",
-      "weather": "晴れ",
-      "wind": "南の風　嶺北北部　では　後　南の風　強く",
-      "precipitation_pct": 0,
-      "rain_risk": false
-    },
-    {
       "date": "2026-12-01",
-      "weather": "くもり　朝晩　晴れ　所により　昼過ぎ　雨",
-      "wind": "南の風　嶺北北部　では　南の風　強く",
-      "precipitation_pct": 0,
+      "weather": "くもり　夜遅く　晴れ",
+      "wind": "西の風　後　南の風",
+      "precipitation_pct": 10,
       "rain_risk": false
     },
     {
       "date": "2026-12-02",
-      "weather": "晴れ　時々　くもり",
-      "wind": "南の風",
+      "weather": "晴れ",
+      "wind": "南の風　日中　北の風",
+      "precipitation_pct": 0,
+      "rain_risk": false
+    },
+    {
+      "date": "2026-12-03",
+      "weather": "くもり　後　雨",
+      "wind": "南の風　後　北の風　やや強く",
       "precipitation_pct": null,
       "rain_risk": false
     }
@@ -462,25 +462,25 @@
   "weather_data_is_stale": true,
   "estimated_outlook": [
     {
-      "date": "2026-11-30",
-      "estimated_demand": 13225.2,
+      "date": "2026-12-01",
+      "estimated_demand": 12803.6,
+      "weather": "くもり　夜遅く　晴れ",
+      "precipitation_pct": 10,
+      "rain_risk": false,
+      "is_estimated": true
+    },
+    {
+      "date": "2026-12-02",
+      "estimated_demand": 12803.6,
       "weather": "晴れ",
       "precipitation_pct": 0,
       "rain_risk": false,
       "is_estimated": true
     },
     {
-      "date": "2026-12-01",
-      "estimated_demand": 13225.2,
-      "weather": "くもり　朝晩　晴れ　所により　昼過ぎ　雨",
-      "precipitation_pct": 0,
-      "rain_risk": false,
-      "is_estimated": true
-    },
-    {
-      "date": "2026-12-02",
-      "estimated_demand": 13225.2,
-      "weather": "晴れ　時々　くもり",
+      "date": "2026-12-03",
+      "estimated_demand": 12803.6,
+      "weather": "くもり　後　雨",
       "precipitation_pct": null,
       "rain_risk": false,
       "is_estimated": true
