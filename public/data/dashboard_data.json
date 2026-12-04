@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T21:17:31.998941Z",
+  "generated_at": "2026-12-04T10:59:39.022001Z",
   "summary": {
     "past_30_day": {
       "current_total": 228416,
@@ -17,15 +17,22 @@
     {
       "date": "2026-12-04",
       "weather": "晴れ",
-      "wind": "北の風　後　南の風　海上　では　北の風　やや強く",
+      "wind": "南の風　海上　では　後　南の風　やや強く",
       "precipitation_pct": 0,
       "rain_risk": false
     },
     {
       "date": "2026-12-05",
-      "weather": "晴れ　朝晩　くもり　所により　夜遅く　雨",
+      "weather": "晴れ　時々　くもり　夜遅く　雨",
       "wind": "南の風　海上　では　南の風　やや強く",
       "precipitation_pct": 0,
+      "rain_risk": false
+    },
+    {
+      "date": "2026-12-06",
+      "weather": "雨　時々　くもり",
+      "wind": "南の風　後　北の風",
+      "precipitation_pct": null,
       "rain_risk": false
     }
   ],
@@ -465,8 +472,16 @@
     {
       "date": "2026-12-05",
       "estimated_demand": 11793.5,
-      "weather": "晴れ　朝晩　くもり　所により　夜遅く　雨",
+      "weather": "晴れ　時々　くもり　夜遅く　雨",
       "precipitation_pct": 0,
+      "rain_risk": false,
+      "is_estimated": true
+    },
+    {
+      "date": "2026-12-06",
+      "estimated_demand": 11793.5,
+      "weather": "雨　時々　くもり",
+      "precipitation_pct": null,
       "rain_risk": false,
       "is_estimated": true
     }
