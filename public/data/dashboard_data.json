@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T02:38:11.931879Z",
+  "generated_at": "2026-12-08T07:20:59.114608Z",
   "summary": {
     "past_30_day": {
       "current_total": 228416,
@@ -15,22 +15,22 @@
   },
   "weather_strip": [
     {
-      "date": "2026-12-07",
-      "weather": "くもり　夜　雨　所により　夜遅く　雷　を伴う",
-      "wind": "北の風　後　南の風　海上　では　北東の風　やや強く",
-      "precipitation_pct": 10,
-      "rain_risk": false
-    },
-    {
       "date": "2026-12-08",
-      "weather": "雨　昼前　から　時々　くもり　所により　明け方　まで　雷　を伴う",
+      "weather": "くもり　時々　雨",
       "wind": "北の風　後　やや強く",
-      "precipitation_pct": 80,
+      "precipitation_pct": 50,
       "rain_risk": true
     },
     {
       "date": "2026-12-09",
-      "weather": "くもり　一時　雨",
+      "weather": "くもり　昼過ぎ　一時　雨",
+      "wind": "北の風　やや強く",
+      "precipitation_pct": 30,
+      "rain_risk": false
+    },
+    {
+      "date": "2026-12-10",
+      "weather": "くもり　後　雨",
       "wind": "北の風",
       "precipitation_pct": null,
       "rain_risk": false
@@ -467,25 +467,25 @@
   "weather_data_is_stale": true,
   "estimated_outlook": [
     {
-      "date": "2026-12-07",
-      "estimated_demand": 11347.0,
-      "weather": "くもり　夜　雨　所により　夜遅く　雷　を伴う",
-      "precipitation_pct": 10,
-      "rain_risk": false,
-      "is_estimated": true
-    },
-    {
       "date": "2026-12-08",
-      "estimated_demand": 11015.2,
-      "weather": "雨　昼前　から　時々　くもり　所により　明け方　まで　雷　を伴う",
-      "precipitation_pct": 80,
+      "estimated_demand": 11032.3,
+      "weather": "くもり　時々　雨",
+      "precipitation_pct": 50,
       "rain_risk": true,
       "is_estimated": true
     },
     {
       "date": "2026-12-09",
-      "estimated_demand": 11347.0,
-      "weather": "くもり　一時　雨",
+      "estimated_demand": 11393.8,
+      "weather": "くもり　昼過ぎ　一時　雨",
+      "precipitation_pct": 30,
+      "rain_risk": false,
+      "is_estimated": true
+    },
+    {
+      "date": "2026-12-10",
+      "estimated_demand": 11393.8,
+      "weather": "くもり　後　雨",
       "precipitation_pct": null,
       "rain_risk": false,
       "is_estimated": true
