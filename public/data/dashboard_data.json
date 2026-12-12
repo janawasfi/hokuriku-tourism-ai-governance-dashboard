@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T11:08:14.669386Z",
+  "generated_at": "2026-12-12T11:13:35.441654Z",
   "summary": {
     "past_30_day": {
       "current_total": 228416,
@@ -15,23 +15,23 @@
   },
   "weather_strip": [
     {
-      "date": "2026-12-11",
-      "weather": "くもり　所により　雨",
-      "wind": "北の風　後　南の風",
-      "precipitation_pct": 20,
-      "rain_risk": false
-    },
-    {
       "date": "2026-12-12",
-      "weather": "くもり　昼過ぎ　一時　雨　所により　朝　から　昼過ぎ　雷　を伴う",
-      "wind": "南の風　後　北の風　やや強く",
+      "weather": "くもり　夜遅く　晴れ　所により　夜のはじめ頃　まで　雨",
+      "wind": "北の風　海上　では　北東の風　やや強く",
       "precipitation_pct": 20,
       "rain_risk": false
     },
     {
       "date": "2026-12-13",
-      "weather": "くもり",
-      "wind": "北の風",
+      "weather": "くもり　夜遅く　雨",
+      "wind": "北の風　海上　では　北東の風　やや強く",
+      "precipitation_pct": 10,
+      "rain_risk": false
+    },
+    {
+      "date": "2026-12-14",
+      "weather": "くもり　時々　雨",
+      "wind": "北の風　後　やや強く",
       "precipitation_pct": null,
       "rain_risk": false
     }
@@ -462,25 +462,25 @@
   "weather_data_is_stale": true,
   "estimated_outlook": [
     {
-      "date": "2026-12-11",
-      "estimated_demand": 11213.5,
-      "weather": "くもり　所により　雨",
-      "precipitation_pct": 20,
-      "rain_risk": false,
-      "is_estimated": true
-    },
-    {
       "date": "2026-12-12",
-      "estimated_demand": 11901.8,
-      "weather": "くもり　昼過ぎ　一時　雨　所により　朝　から　昼過ぎ　雷　を伴う",
+      "estimated_demand": 11453.6,
+      "weather": "くもり　夜遅く　晴れ　所により　夜のはじめ頃　まで　雨",
       "precipitation_pct": 20,
       "rain_risk": false,
       "is_estimated": true
     },
     {
       "date": "2026-12-13",
-      "estimated_demand": 11901.8,
-      "weather": "くもり",
+      "estimated_demand": 11453.6,
+      "weather": "くもり　夜遅く　雨",
+      "precipitation_pct": 10,
+      "rain_risk": false,
+      "is_estimated": true
+    },
+    {
+      "date": "2026-12-14",
+      "estimated_demand": 10597.5,
+      "weather": "くもり　時々　雨",
       "precipitation_pct": null,
       "rain_risk": false,
       "is_estimated": true
