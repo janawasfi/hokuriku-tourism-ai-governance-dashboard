@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T09:20:16.690283Z",
+  "generated_at": "2026-12-14T09:44:34.082727Z",
   "summary": {
     "past_30_day": {
       "current_total": 228416,
@@ -15,23 +15,23 @@
   },
   "weather_strip": [
     {
-      "date": "2026-12-13",
-      "weather": "くもり　夜遅く　雨",
-      "wind": "南の風　後　北西の風",
-      "precipitation_pct": 50,
-      "rain_risk": true
-    },
-    {
       "date": "2026-12-14",
-      "weather": "雨　昼過ぎ　から　くもり",
-      "wind": "北西の風　後　北の風　やや強く　海上　では　北東の風　強く",
-      "precipitation_pct": 80,
-      "rain_risk": true
+      "weather": "くもり　所により　夜　雨",
+      "wind": "北の風　やや強く　海上　では　北東の風　強く",
+      "precipitation_pct": 30,
+      "rain_risk": false
     },
     {
       "date": "2026-12-15",
+      "weather": "くもり　所により　未明　雨",
+      "wind": "北の風　海上　では　北の風　やや強く",
+      "precipitation_pct": 30,
+      "rain_risk": false
+    },
+    {
+      "date": "2026-12-16",
       "weather": "くもり",
-      "wind": "北の風",
+      "wind": "南の風　後　北の風",
       "precipitation_pct": null,
       "rain_risk": false
     }
@@ -454,16 +454,6 @@
   ],
   "nudges": [
     {
-      "type": "weather",
-      "date": "2026-12-13",
-      "message": "High rain probability — activate the indoor-activity plan and notify guests in advance."
-    },
-    {
-      "type": "weather",
-      "date": "2026-12-14",
-      "message": "High rain probability — activate the indoor-activity plan and notify guests in advance."
-    },
-    {
       "type": "demand",
       "date": "2026-03-05",
       "message": "Very high demand — raise rates and enable on-site upsell offers."
@@ -472,24 +462,24 @@
   "weather_data_is_stale": true,
   "estimated_outlook": [
     {
-      "date": "2026-12-13",
-      "estimated_demand": 10672.4,
-      "weather": "くもり　夜遅く　雨",
-      "precipitation_pct": 50,
-      "rain_risk": true,
-      "is_estimated": true
-    },
-    {
       "date": "2026-12-14",
-      "estimated_demand": 10255.8,
-      "weather": "雨　昼過ぎ　から　くもり",
-      "precipitation_pct": 80,
-      "rain_risk": true,
+      "estimated_demand": 9866.0,
+      "weather": "くもり　所により　夜　雨",
+      "precipitation_pct": 30,
+      "rain_risk": false,
       "is_estimated": true
     },
     {
       "date": "2026-12-15",
-      "estimated_demand": 10580.5,
+      "estimated_demand": 9866.0,
+      "weather": "くもり　所により　未明　雨",
+      "precipitation_pct": 30,
+      "rain_risk": false,
+      "is_estimated": true
+    },
+    {
+      "date": "2026-12-16",
+      "estimated_demand": 9866.0,
       "weather": "くもり",
       "precipitation_pct": null,
       "rain_risk": false,
