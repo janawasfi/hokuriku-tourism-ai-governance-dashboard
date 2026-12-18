@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T02:03:59.796534Z",
+  "generated_at": "2026-12-18T00:34:15.943244Z",
   "summary": {
     "past_30_day": {
       "current_total": 228416,
@@ -15,24 +15,17 @@
   },
   "weather_strip": [
     {
-      "date": "2026-12-17",
-      "weather": "雨　時々　くもり",
-      "wind": "南の風　やや強く　後　西の風　やや強く　海上　では　西の風　強く",
-      "precipitation_pct": 70,
-      "rain_risk": true
-    },
-    {
       "date": "2026-12-18",
       "weather": "くもり　所により　雨",
-      "wind": "西の風　やや強く　後　北西の風　海上　では　はじめ　西の風　強く",
+      "wind": "西の風　やや強く　海上　では　西の風　強く",
       "precipitation_pct": 30,
       "rain_risk": false
     },
     {
       "date": "2026-12-19",
-      "weather": "くもり　一時　雨",
-      "wind": "南の風　後　北の風",
-      "precipitation_pct": null,
+      "weather": "くもり　昼過ぎ　から　時々　雨",
+      "wind": "南の風　後　北の風　海上　では　後　北東の風　やや強く",
+      "precipitation_pct": 30,
       "rain_risk": false
     }
   ],
@@ -454,11 +447,6 @@
   ],
   "nudges": [
     {
-      "type": "weather",
-      "date": "2026-12-17",
-      "message": "High rain probability — activate the indoor-activity plan and notify guests in advance."
-    },
-    {
       "type": "demand",
       "date": "2026-03-05",
       "message": "Very high demand — raise rates and enable on-site upsell offers."
@@ -467,16 +455,8 @@
   "weather_data_is_stale": true,
   "estimated_outlook": [
     {
-      "date": "2026-12-17",
-      "estimated_demand": 6699.7,
-      "weather": "雨　時々　くもり",
-      "precipitation_pct": 70,
-      "rain_risk": true,
-      "is_estimated": true
-    },
-    {
       "date": "2026-12-18",
-      "estimated_demand": 7217.8,
+      "estimated_demand": 7268.1,
       "weather": "くもり　所により　雨",
       "precipitation_pct": 30,
       "rain_risk": false,
@@ -484,9 +464,9 @@
     },
     {
       "date": "2026-12-19",
-      "estimated_demand": 7622.3,
-      "weather": "くもり　一時　雨",
-      "precipitation_pct": null,
+      "estimated_demand": 7671.0,
+      "weather": "くもり　昼過ぎ　から　時々　雨",
+      "precipitation_pct": 30,
       "rain_risk": false,
       "is_estimated": true
     }
