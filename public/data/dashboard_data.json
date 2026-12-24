@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T01:23:26.214341Z",
+  "generated_at": "2026-12-24T01:34:26.917122Z",
   "summary": {
     "past_30_day": {
       "current_total": 228416,
@@ -15,16 +15,16 @@
   },
   "weather_strip": [
     {
-      "date": "2026-12-23",
-      "weather": "晴れ　昼前　から　くもり",
-      "wind": "南の風",
-      "precipitation_pct": 0,
+      "date": "2026-12-24",
+      "weather": "くもり　所により　夕方　まで　雨",
+      "wind": "北西の風　後　北の風　海上　では　北西の風　やや強く",
+      "precipitation_pct": 20,
       "rain_risk": false
     },
     {
-      "date": "2026-12-24",
-      "weather": "くもり",
-      "wind": "南の風　日中　北の風",
+      "date": "2026-12-25",
+      "weather": "雨　明け方　まで　くもり　所により　夜　雷　を伴う",
+      "wind": "南の風　後　西の風　やや強く　海上　では　後　西の風　強く",
       "precipitation_pct": 20,
       "rain_risk": false
     }
@@ -455,17 +455,17 @@
   "weather_data_is_stale": true,
   "estimated_outlook": [
     {
-      "date": "2026-12-23",
+      "date": "2026-12-24",
       "estimated_demand": 11075.2,
-      "weather": "晴れ　昼前　から　くもり",
-      "precipitation_pct": 0,
+      "weather": "くもり　所により　夕方　まで　雨",
+      "precipitation_pct": 20,
       "rain_risk": false,
       "is_estimated": true
     },
     {
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "estimated_demand": 11075.2,
-      "weather": "くもり",
+      "weather": "雨　明け方　まで　くもり　所により　夜　雷　を伴う",
       "precipitation_pct": 20,
       "rain_risk": false,
       "is_estimated": true
