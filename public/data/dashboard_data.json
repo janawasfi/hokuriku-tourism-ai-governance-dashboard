@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T01:34:26.917122Z",
+  "generated_at": "2026-12-25T01:24:50.732397Z",
   "summary": {
     "past_30_day": {
       "current_total": 228416,
@@ -15,18 +15,18 @@
   },
   "weather_strip": [
     {
-      "date": "2026-12-24",
-      "weather": "くもり　所により　夕方　まで　雨",
-      "wind": "北西の風　後　北の風　海上　では　北西の風　やや強く",
-      "precipitation_pct": 20,
-      "rain_risk": false
+      "date": "2026-12-25",
+      "weather": "雨　所により　夜　雷　を伴う",
+      "wind": "南の風　後　西の風　やや強く　海上　では　後　西の風　強く",
+      "precipitation_pct": 80,
+      "rain_risk": true
     },
     {
-      "date": "2026-12-25",
-      "weather": "雨　明け方　まで　くもり　所により　夜　雷　を伴う",
-      "wind": "南の風　後　西の風　やや強く　海上　では　後　西の風　強く",
-      "precipitation_pct": 20,
-      "rain_risk": false
+      "date": "2026-12-26",
+      "weather": "雪　未明　雨　所により　雷　を伴う",
+      "wind": "北の風　やや強く　海上　では　北の風　強く",
+      "precipitation_pct": 70,
+      "rain_risk": true
     }
   ],
   "demand_forecast": [
@@ -447,6 +447,16 @@
   ],
   "nudges": [
     {
+      "type": "weather",
+      "date": "2026-12-25",
+      "message": "High rain probability — activate the indoor-activity plan and notify guests in advance."
+    },
+    {
+      "type": "weather",
+      "date": "2026-12-26",
+      "message": "High rain probability — activate the indoor-activity plan and notify guests in advance."
+    },
+    {
       "type": "demand",
       "date": "2026-03-05",
       "message": "Very high demand — raise rates and enable on-site upsell offers."
@@ -455,19 +465,19 @@
   "weather_data_is_stale": true,
   "estimated_outlook": [
     {
-      "date": "2026-12-24",
-      "estimated_demand": 11075.2,
-      "weather": "くもり　所により　夕方　まで　雨",
-      "precipitation_pct": 20,
-      "rain_risk": false,
+      "date": "2026-12-25",
+      "estimated_demand": 10493.4,
+      "weather": "雨　所により　夜　雷　を伴う",
+      "precipitation_pct": 80,
+      "rain_risk": true,
       "is_estimated": true
     },
     {
-      "date": "2026-12-25",
-      "estimated_demand": 11075.2,
-      "weather": "雨　明け方　まで　くもり　所により　夜　雷　を伴う",
-      "precipitation_pct": 20,
-      "rain_risk": false,
+      "date": "2026-12-26",
+      "estimated_demand": 10923.6,
+      "weather": "雪　未明　雨　所により　雷　を伴う",
+      "precipitation_pct": 70,
+      "rain_risk": true,
       "is_estimated": true
     }
   ]
