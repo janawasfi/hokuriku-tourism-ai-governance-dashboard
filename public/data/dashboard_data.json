@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T01:24:50.732397Z",
+  "generated_at": "2026-12-26T01:15:48.055922Z",
   "summary": {
     "past_30_day": {
       "current_total": 228416,
@@ -15,17 +15,17 @@
   },
   "weather_strip": [
     {
-      "date": "2026-12-25",
-      "weather": "雨　所により　夜　雷　を伴う",
-      "wind": "南の風　後　西の風　やや強く　海上　では　後　西の風　強く",
+      "date": "2026-12-26",
+      "weather": "雪　夜　くもり　所により　雷　を伴う",
+      "wind": "北の風　やや強く　海上　では　北の風　強く",
       "precipitation_pct": 80,
       "rain_risk": true
     },
     {
-      "date": "2026-12-26",
-      "weather": "雪　未明　雨　所により　雷　を伴う",
-      "wind": "北の風　やや強く　海上　では　北の風　強く",
-      "precipitation_pct": 70,
+      "date": "2026-12-27",
+      "weather": "雪か雨　所により　雷　を伴う",
+      "wind": "西の風　やや強く　後　南の風　海上　では　西の風　強く",
+      "precipitation_pct": 80,
       "rain_risk": true
     }
   ],
@@ -448,12 +448,12 @@
   "nudges": [
     {
       "type": "weather",
-      "date": "2026-12-25",
+      "date": "2026-12-26",
       "message": "High rain probability — activate the indoor-activity plan and notify guests in advance."
     },
     {
       "type": "weather",
-      "date": "2026-12-26",
+      "date": "2026-12-27",
       "message": "High rain probability — activate the indoor-activity plan and notify guests in advance."
     },
     {
@@ -465,18 +465,18 @@
   "weather_data_is_stale": true,
   "estimated_outlook": [
     {
-      "date": "2026-12-25",
-      "estimated_demand": 10493.4,
-      "weather": "雨　所により　夜　雷　を伴う",
+      "date": "2026-12-26",
+      "estimated_demand": 10658.3,
+      "weather": "雪　夜　くもり　所により　雷　を伴う",
       "precipitation_pct": 80,
       "rain_risk": true,
       "is_estimated": true
     },
     {
-      "date": "2026-12-26",
-      "estimated_demand": 10923.6,
-      "weather": "雪　未明　雨　所により　雷　を伴う",
-      "precipitation_pct": 70,
+      "date": "2026-12-27",
+      "estimated_demand": 10658.3,
+      "weather": "雪か雨　所により　雷　を伴う",
+      "precipitation_pct": 80,
       "rain_risk": true,
       "is_estimated": true
     }
