@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T01:15:48.055922Z",
+  "generated_at": "2026-12-27T00:43:23.924438Z",
   "summary": {
     "past_30_day": {
       "current_total": 228416,
@@ -15,17 +15,17 @@
   },
   "weather_strip": [
     {
-      "date": "2026-12-26",
-      "weather": "雪　夜　くもり　所により　雷　を伴う",
-      "wind": "北の風　やや強く　海上　では　北の風　強く",
-      "precipitation_pct": 80,
+      "date": "2026-12-27",
+      "weather": "雪　所により　雷　を伴う",
+      "wind": "西の風　やや強く　後　南の風　海上　では　西の風　強く",
+      "precipitation_pct": 90,
       "rain_risk": true
     },
     {
-      "date": "2026-12-27",
-      "weather": "雪か雨　所により　雷　を伴う",
-      "wind": "西の風　やや強く　後　南の風　海上　では　西の風　強く",
-      "precipitation_pct": 80,
+      "date": "2026-12-28",
+      "weather": "雪か雨　時々　くもり　所により　雷　を伴う",
+      "wind": "南の風　やや強く　海上　では　南西の風　強く",
+      "precipitation_pct": 60,
       "rain_risk": true
     }
   ],
@@ -448,12 +448,12 @@
   "nudges": [
     {
       "type": "weather",
-      "date": "2026-12-26",
+      "date": "2026-12-27",
       "message": "High rain probability — activate the indoor-activity plan and notify guests in advance."
     },
     {
       "type": "weather",
-      "date": "2026-12-27",
+      "date": "2026-12-28",
       "message": "High rain probability — activate the indoor-activity plan and notify guests in advance."
     },
     {
@@ -465,18 +465,18 @@
   "weather_data_is_stale": true,
   "estimated_outlook": [
     {
-      "date": "2026-12-26",
-      "estimated_demand": 10658.3,
-      "weather": "雪　夜　くもり　所により　雷　を伴う",
-      "precipitation_pct": 80,
+      "date": "2026-12-27",
+      "estimated_demand": 9578.9,
+      "weather": "雪　所により　雷　を伴う",
+      "precipitation_pct": 90,
       "rain_risk": true,
       "is_estimated": true
     },
     {
-      "date": "2026-12-27",
-      "estimated_demand": 10658.3,
-      "weather": "雪か雨　所により　雷　を伴う",
-      "precipitation_pct": 80,
+      "date": "2026-12-28",
+      "estimated_demand": 9068.1,
+      "weather": "雪か雨　時々　くもり　所により　雷　を伴う",
+      "precipitation_pct": 60,
       "rain_risk": true,
       "is_estimated": true
     }
