@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T02:08:04.870981Z",
+  "generated_at": "2027-01-02T02:10:10.374462Z",
   "summary": {
     "past_30_day": {
       "current_total": 228416,
@@ -15,13 +15,6 @@
   },
   "weather_strip": [
     {
-      "date": "2027-01-01",
-      "weather": "雨　昼過ぎ　から　雪　所により　雷　を伴う",
-      "wind": "西の風　強く　後　北西の風　やや強く　海上　では　北西の風　非常に強く",
-      "precipitation_pct": 90,
-      "rain_risk": true
-    },
-    {
       "date": "2027-01-02",
       "weather": "雪　所により　雷　を伴う",
       "wind": "西の風　やや強く　海上　では　西の風　強く",
@@ -30,8 +23,15 @@
     },
     {
       "date": "2027-01-03",
-      "weather": "雪　時々　くもり",
-      "wind": "北の風　後　南の風",
+      "weather": "雪　所により　雷　を伴う",
+      "wind": "西の風　やや強く　後　北の風　海上　では　西の風　強く",
+      "precipitation_pct": 90,
+      "rain_risk": true
+    },
+    {
+      "date": "2027-01-04",
+      "weather": "くもり　時々　雨か雪",
+      "wind": "南の風",
       "precipitation_pct": null,
       "rain_risk": false
     }
@@ -455,12 +455,12 @@
   "nudges": [
     {
       "type": "weather",
-      "date": "2027-01-01",
+      "date": "2027-01-02",
       "message": "High rain probability — activate the indoor-activity plan and notify guests in advance."
     },
     {
       "type": "weather",
-      "date": "2027-01-02",
+      "date": "2027-01-03",
       "message": "High rain probability — activate the indoor-activity plan and notify guests in advance."
     },
     {
@@ -472,16 +472,8 @@
   "weather_data_is_stale": true,
   "estimated_outlook": [
     {
-      "date": "2027-01-01",
-      "estimated_demand": 7346.0,
-      "weather": "雨　昼過ぎ　から　雪　所により　雷　を伴う",
-      "precipitation_pct": 90,
-      "rain_risk": true,
-      "is_estimated": true
-    },
-    {
       "date": "2027-01-02",
-      "estimated_demand": 7346.0,
+      "estimated_demand": 7454.1,
       "weather": "雪　所により　雷　を伴う",
       "precipitation_pct": 90,
       "rain_risk": true,
@@ -489,8 +481,16 @@
     },
     {
       "date": "2027-01-03",
-      "estimated_demand": 7765.0,
-      "weather": "雪　時々　くもり",
+      "estimated_demand": 7454.1,
+      "weather": "雪　所により　雷　を伴う",
+      "precipitation_pct": 90,
+      "rain_risk": true,
+      "is_estimated": true
+    },
+    {
+      "date": "2027-01-04",
+      "estimated_demand": 7699.4,
+      "weather": "くもり　時々　雨か雪",
       "precipitation_pct": null,
       "rain_risk": false,
       "is_estimated": true
